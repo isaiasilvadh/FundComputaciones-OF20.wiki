@@ -1,1 +1,0 @@
-![identificacion de variables ](https://raw.githubusercontent.com/isaiasilvadh/-FundComputaciones-OF20/aa18f79a6e0300788ea58b28e6d6f27006b41787/Captura.PNG)
