@@ -1,14 +1,20 @@
 **Ejercicio 05.01**
 
 **1. 48 + 25 *10 / 4 + 5**
+
 48 + 250 / 4+5
+
 48 + 62.5 + 5
+
 115.5
 
 **2. 50 / 5 > 30 v 2 = 2**
 10 > 30 v 2 = 2
+
 false v 2 = 2
-false v true 
+
+false v true
+ 
 true
 
 **3. (20 + 30) / (10 * (4 /2))**
@@ -26,7 +32,7 @@ MontoCompra<- (PrecioProducto*PrecioUnitario) - MontoDescuento
 
 AutorizacionCredito <-> (MontoCompra <CreditoDisponible)
 
-**3.RechazoCredito es lo contrario a AutorizacionCredito **
+**3.RechazoCredito es lo contrario a AutorizacionCredito**
 
 RechazoCredito <- -(AutorizacionCredito)
 
