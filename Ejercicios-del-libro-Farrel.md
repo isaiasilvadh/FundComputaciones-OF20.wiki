@@ -1,22 +1,21 @@
  1.  Explique por qué cada uno de los siguientes puede ser o no un nombre de variable adecuado para usted. 
 
 
+ a)  d = Si, se puede representar cualquier dato en esa variable
 
- a)  d
+ b)  dsctamt = Si porque puede representar cualquier cosa 
 
- b)  dsctamt
+ c)  discountAmount = Si, pero el nombre esta muy largo
 
- c)  discountAmount
+ d)  discount Amount = No porque tiene un espacio
 
- d)  discount Amount
+ e)  discount = Si, puede reprensentar cualquier dato
 
- e)  discount
+ f)  discountAmountForEachNewCustomer = No, porque el nombre esta muy largo
 
- f)  discountAmountForEachNewCustomer
+ g)  discountYear2013 = Si, se puede representa cualquier información con esa variable
 
- g)  discountYear2013
-
- h)  2013Discountyear
+ h)  2013Discountyear = No porque se parece al del literal anterior
 
 
 
@@ -24,39 +23,39 @@
 
 
 
- a)  productCost = 100
+ a)  productCost = 100 -> valida
 
- b)  productPrice = productCost
+ b)  productPrice = productCost -> valida
 
- c)  productPrice = productName
+ c)  productPrice = productName -> valida
 
- d)  productPrice = “24.95”
+ d)  productPrice = “24.95” -> no por los caracteres especiales
 
- e)  15.67 = productCost
+ e)  15.67 = productCost -> No porque la respuesta esta antes de la variable
 
- f)  productCost = $1,345.52
+ f)  productCost = $1,345.52 -> No porque contiene caracteres especiales
 
- g)  productCost = productPrice - 10
+ g)  productCost = productPrice - 10 -> valida
 
- h)  productName = “tapete para ratón”
+ h)  productName = “tapete para ratón” -> No porque contiene caracteres especiales
 
- i)  productCost + 20 = productPrice
+ i)  productCost + 20 = productPrice -> No porque contiene espacios
 
- j)  productName = 3-inch nails
+ j)  productName = 3-inch nails -> No porque contiene espacios
 
- k)  productName = 43
+ k)  productName = 43 -> valida
 
- l)  productName = “44”
+ l)  productName = “44” -> No porque contiene caracteres especiales
 
- m)  “99” = productName
+ m)  “99” = productName -> No porque contiene caracteres especiales y esta al revés 
 
- n)  productName = brush
+ n)  productName = brush -> valida
 
- o)  battery = productName
+ o)  battery = productName -> valida
 
- p)  productPrice = productPrice
+ p)  productPrice = productPrice -> valida 
 
- q)  productName = productCost
+ q)  productName = productCost -> valida 
 
 
 
@@ -66,10 +65,44 @@
 
  a)  income + expense * 2
 
+8+6*2
+
+8+12 
+
+20
+
  b)  income + 4 – expense / 2
+
+8+4-6/2
+
+8+4-3
+
+9
 
  c)  (income + expense) * 2
 
+(8+6)*2
+
+10*2
+
+20
+
  d)  income – 3 * 2 + expense
 
+8-3*2+6
+
+8-6+6
+
+8
+
  e)  4 * ((income – expense) + 2) + 10
+
+8*((8-6)+2)+10
+
+4(2+2)+10
+
+4*4+10
+
+16+10
+
+26
