@@ -27,7 +27,7 @@
 
  b)  productPrice = productCost -> valida
 
- c)  productPrice = productName -> valida
+ c)  productPrice = productName -> No, porque es una variable cadena
 
  d)  productPrice = “24.95” -> no por los caracteres especiales
 
@@ -39,7 +39,7 @@
 
  h)  productName = “tapete para ratón” -> No porque contiene caracteres especiales
 
- i)  productCost + 20 = productPrice -> No porque contiene espacios
+ i)  productCost + 20 = productPrice -> Valida
 
  j)  productName = 3-inch nails -> No porque contiene espacios
 
