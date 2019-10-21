@@ -1,6 +1,7 @@
  1.  Explique por qué cada uno de los siguientes puede ser o no un nombre de variable adecuado para usted. 
 
 
+
  a)  d
 
  b)  dsctamt
@@ -20,6 +21,7 @@
 
 
  2.  Si productCost y productPrice son variables numéricas y productName es una variable de cadena, ¿cuáles de las siguientes declaraciones son asignaciones válidas? Si una declaración no lo es, explique por qué no. 
+
 
 
  a)  productCost = 100
@@ -59,6 +61,7 @@
 
 
  3.  Suponga que income = 8 y expense = 6. ¿Cuál es el valor de cada una de las siguientes expresiones?
+
 
 
  a)  income + expense * 2
