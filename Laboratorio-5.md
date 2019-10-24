@@ -1,7 +1,7 @@
 **Desarrollar el algoritmo en lenguaje natural, algoritmo orientado a datos y miniespecificación**
 
 ***
-**Obtencion de Promedios**
+### **Obtención de Promedios**
 
 **Lenguaje Natural**
 
@@ -45,8 +45,10 @@ Inicio
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/prom%20mini.PNG?raw=true)
 
 Fin
+
 ***
-**Conversión de litros a galones**
+
+### **Conversión de litros a galones**
 
 **Lenguaje Natural**
 
@@ -58,7 +60,7 @@ Inicio
 
 Fin
  
-*Algoritmo orientado a datos**
+**Algoritmo orientado a datos**
 
 Inicio
 
