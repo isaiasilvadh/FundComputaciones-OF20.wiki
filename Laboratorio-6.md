@@ -2,7 +2,7 @@
 
 ***
 
-**Diseñar un algoritmo para calcular el área de un triángulo**
+### **Ejemplo 3.7 Diseñar un algoritmo para calcular el área de un triángulo**
 
 * **Declaración de Variables**
 
@@ -23,7 +23,7 @@ Fin
 
 ***
 
-### **Cálculo de la longitud de una circunferencia de radio r**
+### **Ejemplo 3.8 Cálculo de la longitud de una circunferencia de radio r**
 
 * **Declaración de Variables**
 
@@ -43,7 +43,7 @@ Fin
 
 ***
 
-### **Cálculo del volumen de un cono**
+### **Ejemplo 3.9 Cálculo del volumen de un cono**
 
 * **Declaración de Variables**
 
@@ -63,6 +63,26 @@ Inicio
 Fin
 
 ***
+
+### **Ejemplo 3.7 Número total de conexiones entre los servidores de una red**
+
+* **Declaración de Variables**
+
+num i[1-n], ci i[1-n]
+
+* **Inicialización de Variables**
+
+num<-0, c<-0
+
+* **Entrada de datos**
+
+Inicio
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/serv%20mini.PNG?raw=true)
+
+Fin
+
+
 
 
 
