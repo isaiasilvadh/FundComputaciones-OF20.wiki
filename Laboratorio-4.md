@@ -1,6 +1,6 @@
-***
+
 **Tarea 4 Extra clase 1**
-***
+
 **De los ejercicios de algoritmos matemáticos propuestos en la tarea 1, convertirlos en algoritmos de datos**
 
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/2.PNG?raw=true)
@@ -168,6 +168,10 @@ RechazoCredito <- -(AutorizacionCredito)
 26
 
 ***
+
+**Tarea 4 extra clase 3**
+
+**Convertir a algoritmos de datos 
 
 **Ejercicio 1: Se requiere crear un correo electrónico**
 
