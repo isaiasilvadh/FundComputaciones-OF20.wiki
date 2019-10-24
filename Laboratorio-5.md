@@ -31,6 +31,9 @@ Fin
 
 Inicio 
 * //Declaración de Variables
+
 not1 d[1-n], not1 d[1-n],not1 d[1-n]
+
 * Inicialización de Variables
+
 **//Entrada de datos
