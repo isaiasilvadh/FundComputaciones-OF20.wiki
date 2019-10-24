@@ -27,8 +27,10 @@ Inicio
 
 Fin
 
-**Miniespecificación **
+**Miniespecificación**
 
 Inicio 
-* Declaración de Variables
-
+* //Declaración de Variables
+not1 d[1-n], not1 d[1-n],not1 d[1-n]
+* Inicialización de Variables
+**//Entrada de datos
