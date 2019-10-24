@@ -9,4 +9,4 @@ Inicio
 3. Ingresar nota 3
 4. Sumar todas las notas y dividirlas para 3
 5. Presentar el promedio
-Fin
+_Fin_
