@@ -30,10 +30,12 @@ Fin
 **Miniespecificación**
 
 Inicio 
-* //Declaración de Variables
+* **Declaración de Variables**
 
-not1 d[1-n], not1 d[1-n],not1 d[1-n]
+not1 d[1-n], not2 d[1-n], not3 d[1-n], prom d[1-n]
 
-* Inicialización de Variables
+* **Inicialización de Variables**
 
-**//Entrada de datos
+not1<-0, not2<-0, not3<-0, prom<-0
+
+* **Entrada de datos**
