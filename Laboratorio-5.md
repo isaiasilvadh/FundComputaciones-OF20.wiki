@@ -2,7 +2,7 @@
 
 ***
 **Obtencion de Promedios**
-Lenguaje Natural > 
+> Lenguaje Natural
 
 Inicio
 
