@@ -171,7 +171,7 @@ RechazoCredito <- -(AutorizacionCredito)
 
 **Tarea 4 extra clase 3**
 
-**Convertir a algoritmos de datos 
+**Convertir a algoritmos de datos** 
 
 **Ejercicio 1: Se requiere crear un correo electrónico**
 
@@ -195,7 +195,7 @@ RechazoCredito <- -(AutorizacionCredito)
 
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/Correo.PNG?raw=true)
 
-Algoritmo orientado a datos
+**Algoritmo orientado a datos**
 
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/correo2.PNG?raw=true)
 
