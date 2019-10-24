@@ -12,6 +12,7 @@ Inicio
 7.	Escribir contraseña
 8.	Dar click en iniciar sesión 
 9.	Y ya estamos en la plataforma Canvas
+
 Fin
 
 **2.	Algoritmo para hacer un café**
@@ -27,6 +28,7 @@ Inicio
 7.	Poner una cuchara de café en la taza 
 8.	Poner azúcar en la taza de agua
 9.	Café listo 
+
 Fin
 
 **3.	Algoritmo para ir a la universidad**
@@ -43,8 +45,10 @@ Inicio
 8.	Subirse al vehículo
 9.	Abrir la puerta del vehículo 
 10.	Bajarse en la universidad
+
 Fin
-**3 algoritmos que resuelvan problemas matemáticos **
+
+**3 algoritmos que resuelvan problemas matemáticos**
 
 **1.	Algoritmo para saber un número es par o impar**
 
@@ -52,6 +56,7 @@ Inicio
 1.	Ingresar un número
 2.	Si el número es múltiplo de dos, el número es par
 3.	Si el número no es múltiplo de dos, el número es impar
+
 Fin 
 
 **2.	Algoritmo para realizar una suma**
@@ -63,9 +68,10 @@ Inicio
 3.	Sumar desde la derecha columna por columna 
 4.	Si el número sumado da mayor que nueve, se aumentará a la suma siguiente un número 
 5.	En la parte inferior queda el resultado 
+
 Fin
 
-**3.	Algoritmo para saber si un número es primo **
+**3.	Algoritmo para saber si un número es primo**
 
 Inicio
 
@@ -73,4 +79,5 @@ Inicio
 2.	Dividir el número para cada uno de los números anteriores a éste
 3.	Si ninguna división es exacta el número será primo
 4.	Caso contrario el número no es primo
+
 Fin 
