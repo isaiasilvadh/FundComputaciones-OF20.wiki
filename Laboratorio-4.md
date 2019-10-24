@@ -1,3 +1,5 @@
+Tarea 4 Extra clase 1
+De los ejercicios de algoritmos matemáticos propuestos en la tarea 1, convertirlos en algoritmos de datos * *  
 **Ejercicio 1: Se requiere crear un correo electrónico**
 
 **Algoritmo**
