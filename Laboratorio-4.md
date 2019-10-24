@@ -10,7 +10,7 @@
 
 ***
 
-**Tarea 4 Extra clase 2**
+###Tarea 4 Extra clase 2
 
 **Desarrollar los ejercicios del libro de Felipe Ramirez**
 
@@ -170,7 +170,7 @@ RechazoCredito <- -(AutorizacionCredito)
 
 ***
 
-**Tarea 4 extra clase 3**
+###Tarea 4 extra clase 3
 
 **Convertir a algoritmos de datos** 
 
