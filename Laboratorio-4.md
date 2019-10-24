@@ -1,5 +1,5 @@
 
-### **Tarea 4 Extra clase 1**
+*** ### **Tarea 4 Extra clase 1**
 
 
 **De los ejercicios de algoritmos matemáticos propuestos en la tarea 1, convertirlos en algoritmos de datos**
@@ -10,7 +10,7 @@
 
 ***
 
-###Tarea 4 Extra clase 2
+### **Tarea 4 Extra clase 2**
 
 **Desarrollar los ejercicios del libro de Felipe Ramirez**
 
