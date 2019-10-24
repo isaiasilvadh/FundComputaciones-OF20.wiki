@@ -41,5 +41,32 @@ Inicio
 
 Fin
 
+***
+
+### **Cálculo del volumen de un cono**
+
+* **Declaración de Variables**
+
+gen d[1-n], rad d[1-n], pi d[1-n], h d[1-n], vol d[1-n]
+
+* **Inicialización de Variables**
+
+gen<-0, rad<-0, pi<-3.1416, h<-0, vol<-0
+
+
+* **Entrada de datos**
+
+Inicio
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/cono%20mini.PNG?raw=true)
+
+Fin
+
+***
+
+
+
+
+
 
 
