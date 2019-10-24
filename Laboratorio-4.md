@@ -1,5 +1,6 @@
+***
 **Tarea 4 Extra clase 1**
-
+***
 **De los ejercicios de algoritmos matemáticos propuestos en la tarea 1, convertirlos en algoritmos de datos**
 
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/2.PNG?raw=true)
@@ -73,7 +74,7 @@ RechazoCredito <- -(AutorizacionCredito)
  f)  discountAmountForEachNewCustomer = Si, pero no se reocomienda poner variables muy largas.
 
  g)  discountYear2013 = Si, se puede representa cualquier información con esa variable.
-.
+
  h)  2013Discountyear = Si, pero se parece al del literal anterior y puede generar confusión.
 
 
