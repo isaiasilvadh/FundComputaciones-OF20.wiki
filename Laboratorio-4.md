@@ -1,6 +1,6 @@
-**Ejercicio 1: Se requiere crear un correo electrónico **
+**Ejercicio 1: Se requiere crear un correo electrónico**
 
-**Algoritmo **
+**Algoritmo**
 
 1.	Inicio
 2.	Ingresar nombres
@@ -26,7 +26,7 @@ Algoritmo orientado a datos
 
 **Ejercicio 2: Se requiere resolver una regla de tres simples**
 
-**Algoritmo **
+**Algoritmo**
 
 1.	Inicio 
 2.	Ingresar el primer número.
@@ -40,7 +40,7 @@ Algoritmo orientado a datos
 
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/regla%20de%203.PNG?raw=true)
 
-**Algoritmo orientado a datos **
+**Algoritmo orientado a datos**
 
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/Regla%20de%2032.PNG?raw=true)
 
