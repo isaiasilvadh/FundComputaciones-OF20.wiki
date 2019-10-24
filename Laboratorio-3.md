@@ -1,14 +1,24 @@
-Investigar:
+**Investigar:**
 
-Sistemas de numeración, Conversión de decimal a binario, Conversión de binario a decimal, Operación con número binarios
-Realizar al menos dos ejercicios por cada uno de los puntos anterior.
+Sistemas de numeración
+
 Conversión de decimal a binario
+
+Conversión de binario a decimal
+
+Operación con número binarios
+
+Realizar al menos dos ejercicios por cada uno de los puntos anterior.
+
+**Conversión de decimal a binario**
+
 Para hacer la conversión de decimal a binario, hay que ir dividiendo el número decimal entre dos y anotar en el residuo un 0 si el resultado de la división es par y un 1 si es impar. La lista de ceros y unos leídos de abajo a arriba es el resultado.
   
 
-Conversión de binario a decimal 
+**Conversión de binario a decimal **
 
 Dado un número binario, necesitamos tomar un dígito a la vez y multiplicarlo por (2 ^ x) donde x corresponde a la posición del dígito. Al ver el ejemplo, será más fácil entender cómo hacerlo.
+
 Podemos hacer el número binario 100111 en su número decimal, haciendo el siguiente cálculo:
 1 x 2 5 + 0 x 2 4 + 0 x 2 3 + 1 x 2 2 + 1 x 2 1 + 1 x 2 0 =
 = 1 x 32 + 0 x 16 + 0 x 8 + 1 x 4+ 1 x 2 + 1 x 1 =
@@ -19,23 +29,24 @@ Entonces podemos decir lo siguiente:100111 (2) = 39 (10) .
   
 
 
-Operaciones con números binarios
+**Operaciones con números binarios**
 
-Suma de números Binarios
+**Suma de números Binarios**
 
 Las posibles combinaciones al sumar dos bits son
 0 + 0 = 0
 0 + 1 = 1
 1 + 0 = 1
 1 + 1 = 10
-      100110101
+
+       100110101
     +  11010101
-    —————
+    ____________
      1000001010
 
 Operamos como en el sistema decimal: comenzamos a sumar desde la derecha, en nuestro ejemplo, 1 + 1 = 10, entonces escribimos 0 en la fila del resultado y llevamos 1 (este "1" se llama arrastre). A continuación, se suma el acarreo a la siguiente columna: 1 + 0 + 0 = 1, y seguimos hasta terminar todas las columnas (exactamente como en decimal).
   
-Resta de números binarios
+**Resta de números binarios**
 
 El algoritmo de la resta en binario es el mismo que en el sistema decimal. Pero conviene repasar la operación de restar en decimal para comprender la operación binaria, que es más sencilla. Los términos que intervienen en la resta se llaman minuendo, sustraendo y diferencia.
 Las restas básicas 0-0, 1-0 y 1-1 son evidentes:
@@ -74,10 +85,7 @@ Un último ejemplo: vamos a restar 219 - 23 = 196, directamente y utilizando el 
 Y, despreciando el bit que se desborda por la izquierda, llegamos al resultado correcto: 11000100 en binario, 196 en decimal.
 Utilizando el complemento a 1. La resta de dos números binarios puede obtenerse sumando al minuendo el complemento a uno del sustraendo y a su vez sumarle el bit de overflow (bit que se desborda).
 
-  
-
-
-Producto de números binarios
+**Producto de números binarios**
 
 El algoritmo del producto en binario es igual que en números decimales; aunque se lleva cabo con más sencillez, ya que el 0 multiplicado por cualquier número da 0, y el 1 es el elemento neutro del producto.
 Por ejemplo, multipliquemos 10110 por 1001:
@@ -92,7 +100,7 @@ Por ejemplo, multipliquemos 10110 por 1001:
      11000110
 En sistemas electrónicos, donde se suelen utilizar números mayores, no se utiliza este método sino otro llamado algoritmo de Booth.
   
-División de números binarios
+**División de números binarios**
 
 La división en binario es similar a la decimal, la única diferencia es que, a la hora de hacer las restas, dentro de la división, estas deben ser realizadas en binario. Por ejemplo, vamos a dividir 100010010 (274) entre 1101 (13):
 
