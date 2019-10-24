@@ -15,7 +15,7 @@ Inicio
 
 Fin
 
-**Algoritmo orientado a datos **
+**Algoritmo orientado a datos**
 
 Inicio
 
@@ -26,3 +26,9 @@ Inicio
 5. Presentar el promedio (Prom)
 
 Fin
+
+**Miniespecificación **
+
+Inicio 
+* Declaración de Variables
+
