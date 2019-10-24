@@ -1,5 +1,6 @@
 
-***### **Tarea 4 Extra clase 1**
+### **Tarea 4 Extra clase 1**
+
 
 
 **De los ejercicios de algoritmos matemáticos propuestos en la tarea 1, convertirlos en algoritmos de datos**
@@ -170,7 +171,7 @@ RechazoCredito <- -(AutorizacionCredito)
 
 ***
 
-###Tarea 4 extra clase 3
+### **Tarea 4 extra clase 3**
 
 **Convertir a algoritmos de datos** 
 
