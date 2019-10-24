@@ -19,17 +19,18 @@ Fin
 
 Inicio
 
-1. Ingresar nota 1 (not1, d(1-n))
-2. Ingresar nota 2 (not2, d(1-n))
-3. Ingresar nota 3 (not3, d(1-n))
-4. Sumar todas las notas (not1 + not2 + not3) / 3 = (Prom, d(1-n)) 
+1. Ingresar nota 1 (not1, d[1-n])
+2. Ingresar nota 2 (not2, d[1-n])
+3. Ingresar nota 3 (not3, d[1-n])
+4. Sumar todas las notas (not1 + not2 + not3) / 3 = (Prom, d[1-n]) 
 5. Presentar el promedio (Prom)
 
 Fin
 
 **Miniespecificación**
 
-Inicio 
+Inicio
+
 * **Declaración de Variables**
 
  not1 d[1-n], not2 d[1-n], not3 d[1-n], prom d[1-n]
@@ -40,14 +41,49 @@ Inicio
 
 * **Entrada de datos**
 
-<< "Ingresar nota 1"
 
->> not1
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/prom%20mini.PNG?raw=true)
 
-<< "Ingresar nota 2"
+Fin
+***
+**Conversión de litros a galones**
 
->> not2
+**Lenguaje Natural**
+
+Inicio
+
+1. Ingresar valor a convertir
+2. Multiplicar el valor por 0.2642 y dividir para 1
+3. Mostrar resultado de la conversión
+
+Fin
  
-<< "Ingresar nota 3"
+*Algoritmo orientado a datos**
 
-> > not3
+Inicio
+
+1. Ingresar valor a convertir (num d[1-n])
+2. Multiplicar el valor (num * 0.2642) / 1 = (gal [1-n])
+3. Mostrar la conversión (gal)
+
+Fin
+
+**Miniespecificación**
+
+Inicio
+
+* **Declaración de Variables**
+
+num d[1-n], gal d[1-n] 
+
+* **Inicialización de Variables**
+
+num<-0, gal<-0
+
+* **Entrada de datos**
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/gal%20mini.PNG?raw=true)
+
+Fin
+
+
