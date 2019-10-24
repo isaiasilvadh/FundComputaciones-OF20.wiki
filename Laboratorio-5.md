@@ -50,4 +50,4 @@ Inicio
  
 << "Ingresar nota 3"
 
->> not3
+> > not3
