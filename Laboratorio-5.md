@@ -32,10 +32,22 @@ Fin
 Inicio 
 * **Declaración de Variables**
 
-not1 d[1-n], not2 d[1-n], not3 d[1-n], prom d[1-n]
+ not1 d[1-n], not2 d[1-n], not3 d[1-n], prom d[1-n]
 
 * **Inicialización de Variables**
 
-not1<-0, not2<-0, not3<-0, prom<-0
+ not1<-0, not2<-0, not3<-0, prom<-0
 
 * **Entrada de datos**
+
+<< "Ingresar nota 1"
+
+>> not1
+
+<< "Ingresar nota 2"
+
+>> not2
+ 
+<< "Ingresar nota 3"
+
+>> not3
