@@ -18,5 +18,28 @@ Inicio
 
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/tri%20mini.PNG?raw=true)
 
-FIn
+Fin
+
+
+***
+
+### **Cálculo de la longitud de una circunferencia de radio r**
+
+* **Declaración de Variables**
+
+rad d[1-n], pi d[1-n], lon d[1-n]
+
+* **Inicialización de Variables**
+
+rad<-0, pi<-3.1416, lon<-0
+
+* **Entrada de datos**
+
+Inicio
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/rad%20mini.PNG?raw=true)
+
+Fin
+
+
 
