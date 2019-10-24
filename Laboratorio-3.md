@@ -1,6 +1,5 @@
 **Investigar:**
 
-Sistemas de numeración
 
 Conversión de decimal a binario
 
@@ -15,7 +14,7 @@ Realizar al menos dos ejercicios por cada uno de los puntos anterior.
 Para hacer la conversión de decimal a binario, hay que ir dividiendo el número decimal entre dos y anotar en el residuo un 0 si el resultado de la división es par y un 1 si es impar. La lista de ceros y unos leídos de abajo a arriba es el resultado.
   
 
-**Conversión de binario a decimal **
+**Conversión de binario a decimal**
 
 Dado un número binario, necesitamos tomar un dígito a la vez y multiplicarlo por (2 ^ x) donde x corresponde a la posición del dígito. Al ver el ejemplo, será más fácil entender cómo hacerlo.
 
