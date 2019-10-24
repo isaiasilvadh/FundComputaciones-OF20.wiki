@@ -1,7 +1,8 @@
-**Desarrollar al algoritmo en lenguaje natural, algoritmo orientado a datos y miniespecificación**
+**Desarrollar el algoritmo en lenguaje natural, algoritmo orientado a datos y miniespecificación**
 
 ***
 **Obtencion de Promedios**
+Lenguaje Natural > 
 
 Inicio
 
