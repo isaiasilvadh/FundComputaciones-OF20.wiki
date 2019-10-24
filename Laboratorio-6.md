@@ -84,7 +84,8 @@ Fin
 
 ***
 
-### **Ejemplo 3.10 Cálculo del número de metros cúbicos contaminados por una pila**
+### **Ejemplo 3.11 Cálculo del número de metros cúbicos contaminados por una pila**
+
 
 
 * **Declaración de Variables**
@@ -102,6 +103,54 @@ Inicio
 ![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/pila%20mini.PNG?raw=true)
 
 Fin
+
+***
+
+### **Ejemplo 3.12 Cálculo de la resistencia total de un circuito en paralelo**
+
+
+* **Declaración de Variables**
+
+r1 d[1-n], r2 d[1-n], rt d[1-n]
+
+* **Inicialización de Variables**
+
+r1<-0, r2<-0, rt<-0
+
+* **Entrada de datos**
+
+Inicio
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/resistencia%20mini.PNG?raw=true)
+
+Fin
+
+***
+
+### **Ejemplo 3.13 Área del trapecio circular**
+
+
+* **Declaración de Variables**
+
+rma i[1-n], rme i[1-n], g i[1-n], pi i[1-n], area i[1-n]
+
+
+* **Inicialización de Variables**
+
+rma<-0, rme<-0, g<-0, pi<-3.1416, area<-0
+
+* **Entrada de datos**
+
+Inicio
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/trapecio%20mini.PNG?raw=true)
+
+Fin
+
+***
+
+### **Ejemplo 3.14**
+
 
 
 
