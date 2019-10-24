@@ -64,7 +64,7 @@ Fin
 
 ***
 
-### **Ejemplo 3.7 Número total de conexiones entre los servidores de una red**
+### **Ejemplo 3.10 Número total de conexiones entre los servidores de una red**
 
 * **Declaración de Variables**
 
@@ -82,7 +82,26 @@ Inicio
 
 Fin
 
+***
 
+### **Ejemplo 3.10 Cálculo del número de metros cúbicos contaminados por una pila**
+
+
+* **Declaración de Variables**
+
+n i[1-n], mcc i[1-n]  
+
+* **Inicialización de Variables**
+
+n<-0, mcc<-0
+
+* **Entrada de datos**
+
+Inicio
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/pila%20mini.PNG?raw=true)
+
+Fin
 
 
 
