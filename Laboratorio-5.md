@@ -16,6 +16,7 @@ Inicio
 Fin
 
 **Algoritmo orientado a datos **
+
 Inicio
 
 1. Ingresar nota 1 (not1, d(1-n))
