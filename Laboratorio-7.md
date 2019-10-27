@@ -50,3 +50,7 @@
 ***
 ### **Ejemplo 3.15 Método de ciframiento de Caesar**
 
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/cifrado%20pseint.PNG?raw=true)
+
+***
+
