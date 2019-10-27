@@ -6,7 +6,7 @@
 
 * **Declaración de Variables**
 
-base i[1-n], alt i[1-n], area d[1-n]
+base, i[1-n], alt, i[1-n], area, d[1-n]
 
 * **Inicialización de Variables**
 
@@ -27,7 +27,7 @@ Fin
 
 * **Declaración de Variables**
 
-rad d[1-n], pi d[1-n], lon d[1-n]
+rad, d[1-n], pi, d[1-n], lon, d[1-n]
 
 * **Inicialización de Variables**
 
@@ -47,7 +47,7 @@ Fin
 
 * **Declaración de Variables**
 
-gen d[1-n], rad d[1-n], pi d[1-n], h d[1-n], vol d[1-n]
+gen, d[1-n], rad, d[1-n], pi, d[1-n], h, d[1-n], vol, d[1-n]
 
 * **Inicialización de Variables**
 
@@ -68,7 +68,7 @@ Fin
 
 * **Declaración de Variables**
 
-num i[1-n], ci i[1-n]
+num, i[1-n], ci, i[1-n]
 
 * **Inicialización de Variables**
 
@@ -90,7 +90,7 @@ Fin
 
 * **Declaración de Variables**
 
-n i[1-n], mcc i[1-n]  
+n, i[1-n], mcc, i[1-n]  
 
 * **Inicialización de Variables**
 
@@ -111,7 +111,7 @@ Fin
 
 * **Declaración de Variables**
 
-r1 d[1-n], r2 d[1-n], rt d[1-n]
+r1, d[1-n],  r2, d[1-n], rt, d[1-n]
 
 * **Inicialización de Variables**
 
@@ -132,7 +132,7 @@ Fin
 
 * **Declaración de Variables**
 
-rma i[1-n], rme i[1-n], g i[1-n], pi i[1-n], area i[1-n]
+rma, i[1-n], rme, i[1-n], g, i[1-n], pi, i[1-n], area, i[1-n]
 
 
 * **Inicialización de Variables**
@@ -149,7 +149,49 @@ Fin
 
 ***
 
-### **Ejemplo 3.14**
+### **Ejemplo 3.14 Cálculo del valor presente**
+
+* **Declaración de Variables**
+
+c, i[0-n], k, i[0-n], t, d[0-n], vp, d[0-n]
+
+* **Inicialización de Variables**
+
+c<-0, k<-0, t<-0, vp<-0
+
+
+* **Entrada de datos**
+
+Inicio
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/capital%20mini.PNG?raw=true)
+
+Fin
+
+
+***
+
+### **Ejemplo 3.15 Método de ciframiento de Caesar**
+
+* **Declaración de Variables**
+
+d, i[0-n], n, i[0-n], c, i[0-n] 
+
+* **Inicialización de Variables**
+
+d<-0, n<-0, c<-0
+
+* **Entrada de datos**
+
+Inicio
+
+![](https://github.com/isaiasilvadh/FundComputaciones-OF20/blob/master/cifrado%20mini.PNG?raw=true)
+
+Fin
+
+
+
+
 
 
 
