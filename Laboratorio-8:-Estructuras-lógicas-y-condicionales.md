@@ -382,17 +382,22 @@ t
 
 Fin_si
 
-2.Inicio
+***
 
-dia, i(1-31)
 
-mes, i(1-12)
+**Ejercicio 2**
 
-año, i(1990-2010)
+* **Declaración de Variables**
+
+dia, i(1-31), mes, i(1-12), año, i(1990-2010)
+
+* **Inicialización de Variables**
 
 dia<-0, mes<-0, año<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"Ingrese el dia"
 
@@ -411,13 +416,23 @@ Si(dia<=31)entonces
 Si(mes<=12)entonces
 
 Si(año>=1990)&&(año>=2010)
-3.Inicio
+
+***
+
+
+*Ejercicio 3**
+
+* **Declaración de Variables**
 
 a, b, i(0-n)
 
+* **Inicialización de Variables**
+
 a<-0, b<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"Ingrese el 1er numero"
 
@@ -439,7 +454,10 @@ Fin_si
 
 Fin
 
-4.Inicio
+***
+
+
+**Ejercicio 4**
 
 t, i(1-60)
 
