@@ -32,6 +32,7 @@ Entrada: El tiempo Salida: Presión en psi.
 
 **Ejercicio 10**
  Escriba un programa que lea tres enteros y emita un mensaje que indique si están o no en orden numerico.
+
 Entrada: 3 
 
 Entrada: 2
