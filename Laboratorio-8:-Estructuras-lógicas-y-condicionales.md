@@ -420,7 +420,7 @@ Si(año>=1990)&&(año>=2010)
 ***
 
 
-*Ejercicio 3**
+**Ejercicio 3**
 
 * **Declaración de Variables**
 
@@ -459,13 +459,17 @@ Fin
 
 **Ejercicio 4**
 
-t, i(1-60)
+* **Declaración de Variables**
 
-p, d(0-n)
+t, i(1-60) p, d(0-n)
+
+* **Inicialización de Variables**
 
 t<-0, p<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"Ingrese el tiempo"
 
@@ -487,13 +491,19 @@ Fin_si
 
 Fin
 
-5.Inicio
+**Ejercicio 5**
+
+* **Declaración de Variables**
 
 a, b, c, d, d(0-n)
 
+* **Inicialización de Variables**
+
 a<-0, b<-0, c<-0, d<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"INgrese el valor de a"
 
@@ -521,13 +531,19 @@ Fin_si
 
 Fin
 
-7.Inicio
+**Ejercicio 7**
+
+* **Declaración de Variables**
 
 a, b, i(0-n)
 
+* **Inicialización de Variables**
+
 a<-0, b<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"Ingrese el numero a"
 
@@ -549,17 +565,21 @@ Fin_si
 
 Fin
 
-8.Inicio
 
-Fin
 
-10.Inicio
+**Ejercicio 10**
+
+* **Declaración de Variables**
 
 a, b, c, i(0-n)
 
+* **Inicialización de Variables**
+
 a<-0, b<-0, c<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"Ingrese el valor de a"
 
@@ -591,13 +611,19 @@ Fin_si
 
 Fin
 
-11.Inicio
+**Ejercicio 11**
+
+* **Declaración de Variables**
 
 x, i(0-n)
 
+* **Inicialización de Variables**
+
 x<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"Ingrese el numero"
 
@@ -615,13 +641,19 @@ Fin_si
 
 Fin
 
-14.Inicio
+**Ejercicio 14**
+
+* **Declaración de Variables**
 
 n, i(0-n)
 
+* **Inicialización de Variables**
+
 n<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"Ingrese el numero"
 
@@ -635,13 +667,19 @@ SiNo
 
 Si() Fin
 
-17.Inicio
+**Ejercicio 17**
+
+* **Declaración de Variables**
 
 alum, precio i(1-n)
 
+* **Inicialización de Variables**
+
 alum<-0, precio<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
 
 <<"Ingrese la cantidad de alumnos"
 
@@ -663,13 +701,20 @@ Fin_si
 
 Fin
 
-18.Inicio
+**Ejercicio 18
+
+* **Declaración de Variables**
 
 a, b, c, i(0-n)
 
+* **Inicialización de Variables**
+
 a<-0, b<-0, c<-0
 
-//Proceso
+* **Entrada de datos**
+
+Inicio
+
 
 <<"Ingrese el valor del 1er numero"
 
