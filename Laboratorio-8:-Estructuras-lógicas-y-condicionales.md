@@ -491,6 +491,9 @@ Fin_si
 
 Fin
 
+***
+
+
 **Ejercicio 5**
 
 * **Declaración de Variables**
@@ -531,6 +534,9 @@ Fin_si
 
 Fin
 
+***
+
+
 **Ejercicio 7**
 
 * **Declaración de Variables**
@@ -565,6 +571,8 @@ Fin_si
 
 Fin
 
+
+***
 
 
 **Ejercicio 10**
@@ -612,6 +620,9 @@ Fin_si
 
 Fin
 
+
+***
+
 **Ejercicio 11**
 
 * **Declaración de Variables**
@@ -641,6 +652,9 @@ SiNo
 Fin_si
 
 Fin
+
+
+***
 
 **Ejercicio 14**
 
@@ -701,6 +715,9 @@ precio<-(10000+(alum*5000))
 Fin_si
 
 Fin
+
+***
+
 
 **Ejercicio 18**
 
