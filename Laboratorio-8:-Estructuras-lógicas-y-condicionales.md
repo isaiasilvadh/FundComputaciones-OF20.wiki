@@ -590,6 +590,7 @@ a
 b
 
 <<"Ingrese el valor de c"
+c
 
 Si(b>a)entonces
 
@@ -701,7 +702,7 @@ Fin_si
 
 Fin
 
-**Ejercicio 18
+**Ejercicio 18**
 
 * **Declaración de Variables**
 
