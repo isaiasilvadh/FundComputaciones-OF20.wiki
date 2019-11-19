@@ -1,12 +1,12 @@
 ### **Ejercicio 1**
 
-INICIO
+Inicio
 
 dia i(0-n)
 
 dia<-0
 
-<<"Ingrese un numero del 1 al 7 para indicar que dia de la semana quiere que se presente en pantalla"
+<<"Ingrese un numero del 1 al 7 para verificar el día de la semana que quiere ver"
 
 dia
 
@@ -56,7 +56,7 @@ Fin_O7
 
 Fin_DependiendoDe
 
-FIN
+Fin
 
 ***
 
@@ -69,31 +69,31 @@ dinero d(0-n)
 
 dinero<-0
 
-<<"Ingrese la cantidad de dinero para las compras"
+<<"Ingrese el dinero recibido"
 
 dinero
 
 Si(dinero>=50000)
 
-<<"Con ",+dinero " podra comprar el paquete A que consiste en: una televisión, un modular, tres pares de zapatos, cinco camisas y cinco pantalones"
+<<"Con ",+dinero " podrá comprar el paquete A: una televisión, un modular, tres pares de zapatos, cinco camisas y cinco pantalones"
 
 SiNo
 
 Si(dinero>=20000 && dinero<50000)
 
-<<"Con ",+dinero " podra comprar el paquete B que consiste en: una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones"
+<<"Con ",+dinero " podrá comprar el paquete B: una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones"
 
 SiNo
 
 Si(dinero>=10000 && dinero<20000)
 
-<<"Con ",+dinero " podra comprar el paquete C que consiste en: dos pares de zapatos, tres camisas y tres pantalones"
+<<"Con ",+dinero " podrá comprar el paquete C: dos pares de zapatos, tres camisas y tres pantalones"
 
 SiNo
 
 Si(dinero<10000)
 
-<<"Con ",+dinero "podra comprar el paquete D que consiste en: un par de zapatos, dos camisas y dos pantalones."
+<<"Con ",+dinero "podrá comprar el paquete D: un par de zapatos, dos camisas y dos pantalones."
 
 Fin_si
 
@@ -103,4 +103,4 @@ Fin_si
 
 Fin_si
 
-FIN
+Fin
