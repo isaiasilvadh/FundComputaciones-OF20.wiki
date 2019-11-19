@@ -1,4 +1,4 @@
-**### Ejercicio 1**
+### **Ejercicio 1**
 
 INICIO
 
@@ -61,7 +61,7 @@ FIN
 ***
 
 
-**### Ejercicio 2**
+### **Ejercicio 2**
 
 Inicio
 
