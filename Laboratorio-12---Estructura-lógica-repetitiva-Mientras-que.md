@@ -1,4 +1,4 @@
-### **Desarrollar la miniespecificación y prueba de escritorio de los siguientes ejercicios utilice la estructuras Mientras-que: **
+### **Desarrollar la miniespecificación y prueba de escritorio de los siguientes ejercicios utilice la estructuras Mientras-que:**
 
 **Diseñe una miniespecificación que dé como salida todos los números pares del 2 al 100. Presentar cada número.**
 
@@ -27,7 +27,7 @@ num, i(0-n)
 
 num<-25
 
-Mientras (num<=num)&& (num>=0)hacer
+Mientras (num<=num) hacer
 
 num<-num-1
 
