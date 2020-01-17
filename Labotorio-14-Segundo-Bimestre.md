@@ -1,4 +1,4 @@
-b) Proc
+### **b) Proc**
 Entero: i, j, k
 
 Para(i = 3, 1,−1)Haga
@@ -18,58 +18,58 @@ Fin proc
 
 SALIDA: 313 312 311 323 322 333 212 211 222 111
 
-23. Escriba instrucciones Para individuales para los siguientes casos:
-a) Al usar un contador i que tiene valor inicial de 1, un valor final de 20 y un incremento de 1.
+### ** 23. Escriba instrucciones Para individuales para los siguientes casos:**
+###  **a) Al usar un contador i que tiene valor inicial de 1, un valor final de 20 y un incremento de 1.**
 Para(int i = 1, i<=20 , i++){
 
 <<i
 
 }
 
-b) Al usar un contador i cuenta que tiene un valor inicial de 1, un valor final 20 y un incremento de 2.
+### **b) Al usar un contador i cuenta que tiene un valor inicial de 1, un valor final 20 y un incremento de 2.**
 Para(int i = 1, i<=20 , i=i+2){
 
 <<i
 
 }
 
-c) Al usar un contador j que tiene un valor inicial de 1, un valor final de 100 y un incremento de 5.
+### **c) Al usar un contador j que tiene un valor inicial de 1, un valor final de 100 y un incremento de 5.**
 Para(int j = 1, i<=100 , i=i+2){
 
 <<i
 
 }
 
-d) Al usar un contador i cuenta que tiene valor inicial de 20, un valor final de 1 y un incremento de -1.
+### **d) Al usar un contador i cuenta que tiene valor inicial de 20, un valor final de 1 y un incremento de -1.**
 Para(int i = 20, i<=1 , i--){
 
 <<i
 
 }
 
-e) Al usar un contador i cuenta que tiene valor inicial de 20, un valor final de 1 y un incremento de -2.
+### **e) Al usar un contador i cuenta que tiene valor inicial de 20, un valor final de 1 y un incremento de -2.**
 Para(int i = 20, i<=1 , i=i-2){
 
 <<i
 
 }
 
-f) Al usar un contador cuenta que tiene valor inicial de 1.0, un valor final de 16.2 y un incremento de 0.2.
+### **f) Al usar un contador cuenta que tiene valor inicial de 1.0, un valor final de 16.2 y un incremento de 0.2.**
 Para(int i = 1.0, i<=16.2 , i=i+0.2){
 
 <<i
 
 }
 
-g) Al usar un contador xcnt que tiene valor inicial de 20.0, un valor final de 10.0 y un incremento de -
+### **g) Al usar un contador xcnt que tiene valor inicial de 20.0, un valor final de 10.0 y un incremento de -**
 Para(int xcnt = 20.0, i<=10.0 , i--){
 
 <<i
 
 }
 
-25. Determine el valor de la variable total después que se ejecuta cada uno de los siguientes ciclos.
-a) Proc
+### **25. Determine el valor de la variable total después que se ejecuta cada uno de los siguientes ciclos.**
+### **a) Proc**
 Entero: total, i
 
 total ← 0
@@ -148,7 +148,7 @@ Fin proc
 
 SALIDA: 0.5 0.25 0.125 0.0625 0.03125
 
-27. Escriba un algoritmo que calcule y visualice el mas grande, el mas pequeño y la media de N números. El valor de N se solicitará al principio del algoritmo y los números serán introducidos por el usuario.
+### **27. Escriba un algoritmo que calcule y visualice el mas grande, el mas pequeño y la media de N números. El valor de N se solicitará al principio del algoritmo y los números serán introducidos por el usuario.**
 *Entrada: 1 2 3 2 3 5
 
 Salida: Media: 2.66, Mayor: 5, Menor: 1
@@ -203,7 +203,7 @@ prom= suma/num
 
 FIN
 
-29. Calcule el factorial de un numero leído utilizando las sentencias Mientras que y Para.
+### **29. Calcule el factorial de un numero leído utilizando las sentencias Mientras que y Para.**
 Entrada: 5
 
 Salida: 120
@@ -240,7 +240,7 @@ Fin_Mientras
 
 FIN
 
-36. Construya un algoritmo que reciba como datos de entrada n numeros enteros y regrese como dato de salida el mayor de estos numeros.
+### **36. Construya un algoritmo que reciba como datos de entrada n numeros enteros y regrese como dato de salida el mayor de estos numeros.**
 Entrada: 4 6 2 7 3
 
 Salida: El numero mayor es: 7
