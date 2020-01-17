@@ -24,7 +24,7 @@ Entrada: 1 2 3 4 5 1 6 7 8 9 1 1 2 3 4 1 Salida: La suma de los elementos de la 
       <<"la suma de la diagonal pricipal es: "+sum
     Fin
 ### **12. Escriba un algoritmo que permita sumar el nu ́mero de elementos positivos y**
-### **negativos de una matriz de m × n. Entrada: −1 2 3 4 5 −1 6 7 8 9 −1 1 2 3 4 −1 Salida: La suma de los Nu ́meros Positivos es 54. La suma de los Nu ́meros Negativos es −4.**
+negativos de una matriz de m × n. Entrada: −1 2 3 4 5 −1 6 7 8 9 −1 1 2 3 4 −1 Salida: La suma de los Nu ́meros Positivos es 54. La suma de los Nu ́meros Negativos es −4.**
 
       Inicio
         i,j,n,m,neg,pos,i[o-n],a[1000][1000],i[o-n]
