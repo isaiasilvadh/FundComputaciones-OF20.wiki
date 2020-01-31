@@ -1,44 +1,65 @@
-package ArreglosBidimensionales;
+   public static void main(String[] args) {
 
-import java.util.Scanner;
-
-/**
- *
- * @author isaia
- */
-public class proyecto_algoritmos {
-
-    public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
+
         String ingreso[][] = new String[100][21];
+
         int empelado = 0;
+
         Double costos[][] = new Double[100][21];
+
         double masa_sal = 0;
+
         double ant = 74.50;
+
         double total_ing = 0;
+
         double ant2 = 0;
+
         double apor_iees = 0;
+
         double ing_net = 0;
+
         double tot_des = 0;
+
         Double deposito[] = new Double[10];
+
         double aux = 0;
+
         double comp = 0;
+
         int lim = 0;
+
         System.out.println("ingrese cantidad de empleados");
+
         lim = entrada.nextInt();
+
         int opcion;
+
         boolean bandera = true;
+
         while (bandera == true) {
+
             System.out.println("_____________ MENU PRINCIPAL ____________");
+
             System.out.println("|                                        |");
+
             System.out.println("|   1. Ingresar el codigo                |");
+
             System.out.println("|   2. Buscar empleado (codigo)          |");
+
             System.out.println("|   3. Mensualidades de menor a mayor    |");
+
             System.out.println("|   4. SALIR                             |");
+
             System.out.println("|________________________________________|");
+
             System.out.println("");
+
             System.out.println("Selecione una opcion: ");
+
             opcion = entrada.nextInt();
+
             System.out.println("");
 
             switch (opcion) {
